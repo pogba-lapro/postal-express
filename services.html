@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Postal Express Services</title>
+
+  <!-- FONT AWESOME -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#000;
+      color:white;
+      overflow-x:hidden;
+    }
+
+    /* NAVBAR */
+    .navbar{
+      width:100%;
+      padding:20px 8%;
+      background:#111;
+
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+
+      position:sticky;
+      top:0;
+      z-index:1000;
+
+      border-bottom:2px solid red;
+    }
+
+/* HEADER */
+header{
+    background:#000;
+    padding:15px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    border-bottom:2px solid #ff0000;
+}
+
+  /* LOGO */
+
+  .logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    cursor:pointer;
+}
+
+.logo-icon{
+    width:55px;
+    height:55px;
+    background:red;
+    color:#fff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border-radius:50%;
+    font-size:28px;
+    font-weight:bold;
+    box-shadow:0 0 20px rgba(255,0,0,.5);
+    animation:floatLogo 2s infinite ease-in-out;
+}
+
+.logo-text{
+    color:#fff;
+    font-size:28px;
+    font-weight:700;
+    letter-spacing:1px;
+}
+
+.logo-text span{
+    color:red;
+}
+
+/* ANIMATION */
+
+@keyframes floatLogo{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-5px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.logo-text{
+    font-size:22px;
+}
+
+.logo-icon{
+    width:45px;
+    height:45px;
+    font-size:22px;
+}
+
+}
+nav a{
+    text-decoration:none;
+    color:#fff;
+    margin-left:25px;
+    font-weight:500;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ff0000;
+}
+
+
+    /* HERO SECTION */
+    .hero{
+      width:100%;
+      min-height:70vh;
+
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      flex-direction:column;
+
+      text-align:center;
+      padding:40px;
+
+      background:
+      linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+      url('https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?q=80&w=1600&auto=format&fit=crop');
+
+      background-size:cover;
+      background-position:center;
+    }
+
+    .hero h1{
+      font-size:65px;
+      color:red;
+      margin-bottom:20px;
+
+      animation:fadeIn 2s ease;
+    }
+
+    .hero p{
+      max-width:800px;
+      font-size:20px;
+      line-height:1.8;
+      color:#ddd;
+
+      animation:fadeIn 3s ease;
+    }
+
+    /* SERVICES */
+    .services{
+      width:100%;
+      padding:90px 8%;
+    }
+
+    .section-title{
+      text-align:center;
+      margin-bottom:60px;
+    }
+
+    .section-title h2{
+      color:red;
+      font-size:45px;
+      margin-bottom:15px;
+    }
+
+    .section-title p{
+      color:#ccc;
+      font-size:18px;
+    }
+
+    /* GRID */
+    .service-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(300px,1fr));
+      gap:35px;
+    }
+
+    /* CARD */
+    .service-card{
+      background:#111;
+      border-radius:18px;
+      overflow:hidden;
+
+      border:2px solid #222;
+
+      transition:0.4s ease;
+
+      animation:fadeUp 1.5s ease;
+    }
+
+    .service-card:hover{
+      transform:translateY(-10px);
+      border-color:red;
+    }
+
+    /* IMAGE */
+    .service-card img{
+      width:100%;
+      height:250px;
+      object-fit:cover;
+
+      transition:0.4s ease;
+    }
+
+    .service-card:hover img{
+      animation:bounce 0.7s;
+    }
+
+    /* CONTENT */
+    .service-content{
+      padding:25px;
+    }
+
+    .service-content h3{
+      color:red;
+      font-size:28px;
+      margin-bottom:15px;
+    }
+
+    .service-content p{
+      color:#ccc;
+      line-height:1.8;
+      font-size:16px;
+    }
+
+    /* STATS */
+    .stats{
+      width:100%;
+      padding:20px 8% 90px;
+    }
+
+    .stats-container{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+      gap:30px;
+    }
+
+    .stat-box{
+      background:#111;
+      border-radius:15px;
+      padding:45px 20px;
+
+      text-align:center;
+
+      border:2px solid #222;
+
+      transition:0.4s ease;
+    }
+
+    .stat-box:hover{
+      transform:translateY(-10px);
+      border-color:red;
+    }
+
+    .stat-box i{
+      color:red;
+      font-size:45px;
+      margin-bottom:20px;
+    }
+
+    .stat-box h2{
+      font-size:42px;
+      margin-bottom:10px;
+    }
+
+    .stat-box p{
+      color:#ccc;
+      font-size:17px;
+    }
+
+
+/* FOOTER */
+.footer {
+  background: #000;
+  color: white;
+  padding: 50px 20px;
+  text-align: center;
+  border-top: 3px solid red;
+}
+
+/* COMPANY NAME */
+.footer-logo h2 {
+  color: red;
+  font-size: 35px;
+  margin-bottom: 10px;
+}
+
+.footer-logo p {
+  color: #ccc;
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+/* CONTACT INFO */
+.footer-info {
+  margin-bottom: 30px;
+}
+
+.footer-info p {
+  margin: 12px 0;
+  font-size: 17px;
+  color: #ddd;
+}
+
+.footer-info i {
+  color: red;
+  margin-right: 10px;
+}
+
+/* SOCIAL MEDIA */
+.social-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+
+  margin-bottom: 30px;
+}
+
+/* SOCIAL ICONS */
+.social-icon {
+  width: 55px;
+  height: 55px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 50%;
+  text-decoration: none;
+
+  background: #111;
+  color: red;
+
+  font-size: 22px;
+
+  border: 2px solid red;
+
+  transition: 0.4s ease;
+}
+
+/* HOVER EFFECT */
+.social-icon:hover {
+  background: red;
+  color: white;
+
+  animation: bounce 0.7s;
+}
+
+/* BOUNCING ANIMATION */
+@keyframes bounce {
+  0% {
+    transform: translateY(0);
+  }
+
+  30% {
+    transform: translateY(-15px);
+  }
+
+  50% {
+    transform: translateY(0);
+  }
+
+  70% {
+    transform: translateY(-8px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* COPYRIGHT */
+.footer-copy {
+  border-top: 1px solid #333;
+  padding-top: 20px;
+}
+
+.footer-copy p {
+  color: #aaa;
+  font-size: 15px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+  .footer-logo h2 {
+    font-size: 28px;
+  }
+
+  .footer-info p {
+    font-size: 15px;
+  }
+
+  .social-icon {
+    width: 48px;
+    height: 48px;
+    font-size: 20px;
+  }
+
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+    /* ANIMATIONS */
+    @keyframes fadeIn{
+      from{
+        opacity:0;
+      }
+
+      to{
+        opacity:1;
+      }
+    }
+
+    @keyframes fadeUp{
+      from{
+        opacity:0;
+        transform:translateY(40px);
+      }
+
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+    }
+
+    @keyframes bounce{
+      0%{
+        transform:translateY(0);
+      }
+
+      30%{
+        transform:translateY(-15px);
+      }
+
+      50%{
+        transform:translateY(0);
+      }
+
+      70%{
+        transform:translateY(-8px);
+      }
+
+      100%{
+        transform:translateY(0);
+      }
+    }
+
+    /* RESPONSIVE */
+    @media(max-width:768px){
+
+      .hero h1{
+        font-size:42px;
+      }
+
+      .hero p{
+        font-size:16px;
+      }
+
+      .section-title h2{
+        font-size:35px;
+      }
+
+      .service-content h3{
+        font-size:24px;
+      }
+
+      .stat-box h2{
+        font-size:32px;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">
+
+        <span class="logo-icon">✈</span>
+    
+        <span class="logo-text">
+            POSTAL <span>EXPRESS</span>
+        </span>
+    
+    </div>
+
+  </div>
+  <input type="checkbox" id="menu">
+  
+  <label for="menu" class="menu-btn">☰</label>
+  
+  <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="services.html">Services</a>
+  </nav>
+</header>
+
+  <!-- HERO -->
+  <section class="hero">
+
+    <h1>Worldwide Shipping Solutions</h1>
+
+    <p>
+      Postal Express provides trusted, fast and secure shipping services across the globe with professional logistics support and real-time tracking.
+    </p>
+
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services">
+
+    <div class="section-title">
+      <h2>Our Premium Services</h2>
+
+      <p>
+        Reliable logistics and cargo transportation designed for individuals and businesses.
+      </p>
+    </div>
+
+    <!-- SERVICE GRID -->
+    <div class="service-grid">
+
+      <!-- CARD 1 -->
+      <div class="service-card">
+
+        <img
+          src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?q=80&w=1200&auto=format&fit=crop"
+          alt="Air Freight"
+        >
+
+        <div class="service-content">
+
+          <h3>Air Freight</h3>
+
+          <p>
+            Fast international air cargo delivery with secure shipment tracking and professional handling services.
+          </p>
+
+        </div>
+
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="service-card">
+
+        <img
+          src="https://images.unsplash.com/photo-1565891741441-64926e441838?q=80&w=1200&auto=format&fit=crop"
+          alt="Ocean Freight"
+        >
+
+        <div class="service-content">
+
+          <h3>Ocean Freight</h3>
+
+          <p>
+            Affordable and reliable sea transportation solutions for large cargo and global shipping needs.
+          </p>
+
+        </div>
+
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="service-card">
+
+        <img
+          src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?q=80&w=1200&auto=format&fit=crop"
+          alt="Truck Delivery"
+        >
+
+        <div class="service-content">
+
+          <h3>Truck Delivery</h3>
+
+          <p>
+            Safe ground logistics services with fast delivery support for local and interstate transportation.
+          </p>
+
+        </div>
+
+      </div>
+
+      <!-- CARD 4 -->
+      <div class="service-card">
+
+        <img
+          src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=1200&auto=format&fit=crop"
+          alt="Warehouse"
+        >
+
+        <div class="service-content">
+
+          <h3>Warehouse Storage</h3>
+
+          <p>
+            Secure storage and inventory management solutions for commercial and personal goods.
+          </p>
+
+        </div>
+
+      </div>
+
+      <!-- CARD 5 -->
+      <div class="service-card">
+
+        <img
+          src="https://images.unsplash.com/photo-1553413077-190dd305871c?q=80&w=1200&auto=format&fit=crop"
+          alt="Cargo Tracking"
+        >
+
+        <div class="service-content">
+
+          <h3>Real-Time Tracking</h3>
+
+          <p>
+            Monitor your shipment status anytime with our advanced package tracking technology.
+          </p>
+
+        </div>
+
+      </div>
+
+      <!-- CARD 6 -->
+      <div class="service-card">
+
+        <img
+          src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?q=80&w=1200&auto=format&fit=crop"
+          alt="Express Delivery"
+        >
+
+        <div class="service-content">
+
+          <h3>Express Delivery</h3>
+
+          <p>
+            Quick same-day and urgent shipping services designed for speed and reliability.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+
+    <div class="stats-container">
+
+      <div class="stat-box">
+
+        <i class="fas fa-box"></i>
+
+        <h2>15,000+</h2>
+
+        <p>Packages Delivered</p>
+
+      </div>
+
+      <div class="stat-box">
+
+        <i class="fas fa-users"></i>
+
+        <h2>8,500+</h2>
+
+        <p>Happy Clients</p>
+
+      </div>
+
+      <div class="stat-box">
+
+        <i class="fas fa-globe"></i>
+
+        <h2>120,000+</h2>
+
+        <p>Website Visitors</p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+<!-- FOOTER SECTION -->
+<footer class="footer">
+
+  <!-- COMPANY NAME -->
+  <div class="footer-logo">
+    <h2>Postal Express</h2>
+    <p>Fast, Secure & Reliable Shipping Services</p>
+  </div>
+  
+  <!-- CONTACT INFO -->
+  <div class="footer-info">
+    <p><i class="fas fa-location-dot"></i> United State</p>
+  
+    <p><i class="fas fa-phone"></i> +237 654 765 258</p>
+  
+    <p><i class="fas fa-envelope"></i> alobiablizy@gmail.com</p>
+  </div>
+  
+  <!-- SOCIAL MEDIA -->
+  <div class="social-footer">
+  
+    <a href="https://facebook.com" target="_blank" class="social-icon">
+      <i class="fab fa-facebook-f"></i>
+    </a>
+  
+    <a href="https://wa.me/237654765258" target="_blank" class="social-icon">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+  
+    <a href="https://linkedin.com" target="_blank" class="social-icon">
+      <i class="fab fa-linkedin-in"></i>
+    </a>
+  
+    <a href="https://instagram.com" target="_blank" class="social-icon">
+      <i class="fab fa-instagram"></i>
+    </a>
+  
+  </div>
+  
+  <!-- COPYRIGHT -->
+  <div class="footer-copy">
+    <p>© 2026 Postal Express. All Rights Reserved.</p>
+  </div>
+  
+  </footer>
+
+</body>
+</html>

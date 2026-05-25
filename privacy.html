@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Privacy Policy - Postal Express</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+   /* LOGO */
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    cursor:pointer;
+}
+
+.logo-icon{
+    width:55px;
+    height:55px;
+    background:red;
+    color:#fff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border-radius:50%;
+    font-size:28px;
+    font-weight:bold;
+    box-shadow:0 0 20px rgba(255,0,0,.5);
+    animation:floatLogo 2s infinite ease-in-out;
+}
+
+.logo-text{
+    color:#fff;
+    font-size:28px;
+    font-weight:700;
+    letter-spacing:1px;
+}
+
+.logo-text span{
+    color:red;
+}
+
+/* ANIMATION */
+
+@keyframes floatLogo{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-5px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.logo-text{
+    font-size:22px;
+}
+
+.logo-icon{
+    width:45px;
+    height:45px;
+    font-size:22px;
+}
+
+}
+
+
+/* CONTACT INFO */
+.footer-info {
+  margin-bottom: 30px;
+}
+
+.footer-info p {
+  margin: 12px 0;
+  font-size: 17px;
+  color: #ddd;
+}
+
+.footer-info i {
+  color: red;
+  margin-right: 10px;
+}
+
+/* SOCIAL MEDIA */
+.social-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+
+  margin-bottom: 30px;
+}
+
+/* SOCIAL ICONS */
+.social-icon {
+  width: 55px;
+  height: 55px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 50%;
+  text-decoration: none;
+
+  background: #111;
+  color: red;
+
+  font-size: 22px;
+
+  border: 2px solid red;
+
+  transition: 0.4s ease;
+}
+
+/* HOVER EFFECT */
+.social-icon:hover {
+  background: red;
+  color: white;
+
+  animation: bounce 0.7s;
+}
+
+/* BOUNCING ANIMATION */
+@keyframes bounce {
+  0% {
+    transform: translateY(0);
+  }
+
+  30% {
+    transform: translateY(-15px);
+  }
+
+  50% {
+    transform: translateY(0);
+  }
+
+  70% {
+    transform: translateY(-8px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* COPYRIGHT */
+.footer-copy {
+  border-top: 1px solid #333;
+  padding-top: 20px;
+}
+
+.footer-copy p {
+  color: #aaa;
+  font-size: 15px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+  .footer-logo h2 {
+    font-size: 28px;
+  }
+
+  .footer-info p {
+    font-size: 15px;
+  }
+
+  .social-icon {
+    width: 48px;
+    height: 48px;
+    font-size: 20px;
+  }
+
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#111;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* HEADER */
+
+header{
+    background:#000;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-bottom:2px solid red;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    color:red;
+    font-size:28px;
+    font-weight:700;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    margin-left:25px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:red;
+}
+
+/* HERO */
+
+.hero{
+    height:50vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:
+    linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+    url('https://cdn.prod.website-files.com/5911d24610a55911c7909dd9/69666a3928549a492d5f0050_cyber.jpg');
+
+    background-size:cover;
+    background-position:center;
+}
+
+.hero h1{
+    font-size:65px;
+    animation:fadeHero 1.5s ease;
+}
+
+.hero span{
+    color:red;
+}
+
+/* CONTENT */
+
+.policy-container{
+    max-width:1100px;
+    margin:auto;
+    padding:100px 8%;
+}
+
+.policy-box{
+    background:#1a1a1a;
+    padding:40px;
+    border-radius:15px;
+    margin-bottom:35px;
+    border:1px solid #222;
+    opacity:0;
+    transform:translateY(60px);
+    transition:1s;
+}
+
+.policy-box.active{
+    opacity:1;
+    transform:translateY(0);
+}
+
+.policy-box:hover{
+    border-color:red;
+    box-shadow:0 0 20px rgba(255,0,0,.2);
+}
+
+.policy-box h2{
+    color:red;
+    margin-bottom:20px;
+}
+
+.policy-box p{
+    color:#ccc;
+    line-height:1.9;
+    font-size:16px;
+}
+
+/* FOOTER */
+
+footer{
+    background:#000;
+    padding:40px;
+    text-align:center;
+    border-top:2px solid red;
+}
+
+footer p{
+    color:#aaa;
+}
+
+/* FLOATING BUTTON */
+
+.chat-btn{
+    position:fixed;
+    bottom:25px;
+    right:25px;
+    width:65px;
+    height:65px;
+    border-radius:50%;
+    background:red;
+    color:#fff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-decoration:none;
+    font-size:30px;
+    box-shadow:0 0 20px rgba(255,0,0,.5);
+    animation:float 2s infinite ease-in-out;
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeHero{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-10px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+header{
+    flex-direction:column;
+    gap:15px;
+}
+
+.hero h1{
+    font-size:42px;
+}
+
+.policy-box{
+    padding:25px;
+}
+
+}
+
+</style>
+
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+
+        <span class="logo-icon">✈</span>
+    
+        <span class="logo-text">
+            POSTAL <span>EXPRESS</span>
+        </span>
+    
+    </div>
+
+  </div>
+  <input type="checkbox" id="menu">
+  
+  <label for="menu" class="menu-btn">☰</label>
+  
+  <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="services.html">Services</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<h1>
+Privacy <span>Policy</span>
+</h1>
+
+</section>
+
+<!-- POLICY CONTENT -->
+
+<section class="policy-container">
+
+<div class="policy-box fade">
+
+<h2>Information Collection</h2>
+
+<p>
+Postal Express collects customer information including names, email addresses, shipping addresses, and phone numbers to process deliveries, improve services, and provide shipment tracking support.
+</p>
+
+</div>
+
+<div class="policy-box fade">
+
+<h2>Shipment Tracking Data</h2>
+
+<p>
+Tracking numbers and shipment history are securely stored within our database system. Customers can access shipment information using their assigned tracking numbers.
+</p>
+
+</div>
+
+<div class="policy-box fade">
+
+<h2>Customer Privacy</h2>
+
+<p>
+We do not sell or distribute customer personal information to third parties except where required for shipping, legal obligations, or delivery operations.
+</p>
+
+</div>
+
+<div class="policy-box fade">
+
+<h2>Payment Security</h2>
+
+<p>
+All payment transactions and customer billing information are protected using secure encryption and security protocols to prevent unauthorized access.
+</p>
+
+</div>
+
+<div class="policy-box fade">
+
+<h2>Cookies & Analytics</h2>
+
+<p>
+Our platform may use cookies and analytics tools to improve website performance, track user experience, and enhance customer interaction.
+</p>
+
+</div>
+
+<div class="policy-box fade">
+
+<h2>Third-Party Services</h2>
+
+<p>
+Postal Express may integrate third-party services including payment processors, maps, and logistics providers to improve delivery and operational services.
+</p>
+
+</div>
+
+<div class="policy-box fade">
+
+<h2>Data Protection</h2>
+
+<p>
+We apply security measures and database protection systems to secure customer data from unauthorized access, misuse, or data breaches.
+</p>
+
+</div>
+
+<div class="policy-box fade">
+
+<h2>Contact Information</h2>
+
+<p>
+For privacy concerns or questions regarding your shipment information, contact us at:
+<br><br>
+
+<strong style="color:red;">
+alobiablizy@gmail.com
+</strong>
+
+</p>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+
+<!-- FLOATING CHAT -->
+
+<a href="mailto:alobiablizy@gmail.com" class="chat-btn">
+💬
+</a>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+/* FADE IN POLICY BOXES */
+
+const boxes = document.querySelectorAll(".policy-box");
+
+window.addEventListener("scroll", () => {
+
+    boxes.forEach(box => {
+
+        const top = box.getBoundingClientRect().top;
+
+        if(top < window.innerHeight - 100){
+
+            box.classList.add("active");
+
+        }
+
+    });
+
+});
+
+</script>
+<!-- FONT AWESOME -->
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+/>
+
+<!-- FOOTER SECTION -->
+<footer class="footer">
+
+  <!-- COMPANY NAME -->
+  <div class="footer-logo">
+    <h2>Postal Express</h2>
+    <p>Fast, Secure & Reliable Shipping Services</p>
+  </div>
+
+  <!-- CONTACT INFO -->
+  <div class="footer-info">
+    <p><i class="fas fa-location-dot"></i> United State</p>
+
+    <p><i class="fas fa-phone"></i> +237 654 765 258</p>
+
+    <p><i class="fas fa-envelope"></i> alobiablizy@gmail.com</p>
+  </div>
+
+  <!-- SOCIAL MEDIA -->
+  <div class="social-footer">
+
+    <a href="https://facebook.com" target="_blank" class="social-icon">
+      <i class="fab fa-facebook-f"></i>
+    </a>
+
+    <a href="https://wa.me/237654765258" target="_blank" class="social-icon">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <a href="https://linkedin.com" target="_blank" class="social-icon">
+      <i class="fab fa-linkedin-in"></i>
+    </a>
+
+    <a href="https://instagram.com" target="_blank" class="social-icon">
+      <i class="fab fa-instagram"></i>
+    </a>
+
+</div>
+  
+
+</footer>
+
+</body>
+</html>
